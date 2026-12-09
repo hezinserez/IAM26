@@ -5,7 +5,7 @@ void cubox()
 {
   // identifier of tracking media
   Int_t indVac = gGeoManager->GetMedium("Vacuum")->GetId();
-  Int_t indCu  = gGeoManager->GetMedium("Cu")->GetId();
+  Int_t indCu  = gGeoManager->GetMedium("Fe")->GetId();
   
   //half lengths!!! Defines a .2 cm x 20 cm x 20 cm box
   Double_t exphXYZ[3] = { 4.,10.,10. };
